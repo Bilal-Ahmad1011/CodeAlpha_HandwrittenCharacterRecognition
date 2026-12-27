@@ -1,0 +1,11 @@
+tensorflow==2.16.1
+keras==3.3.3
+tensorflow-datasets>=4.9.4,<5
+importlib-resources>=6.4,<7
+tensorflow-metadata>=1.15,<1.16
+numpy>=1.26,<2
+Pillow>=10,<12
+scikit-learn>=1.4,<2
+streamlit>=1.35,<2
+streamlit-drawable-canvas==0.9.3
+pytest>=8,<9
