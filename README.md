@@ -9,6 +9,15 @@ A Streamlit application that recognizes a single handwritten digit or character 
 - Train and evaluate compact CNNs for digit and character recognition.
 - Modular data, preprocessing, model, training, evaluation, and inference code.
 
+## Project Performance
+
+Metrics below were obtained using the official test datasets.
+
+| Dataset | Classes | Test Accuracy | Precision | Recall | F1-score |
+|---|---:|---:|---:|---:|---:|
+| MNIST | 10 | 89.62% | 89.51% | 89.55% | 89.43% |
+| EMNIST Balanced | 47 | 73.47% | 73.49% | 73.47% | 72.86% |
+
 ## Technologies
 
 Python 3.10–3.12, TensorFlow/Keras, TensorFlow Datasets, Streamlit, Pillow, NumPy, and scikit-learn.
@@ -48,6 +57,37 @@ streamlit run app.py
 
 Select a dataset in the sidebar, upload an image or draw one character, then
 choose **Recognize character**. The app does not train models automatically.
+
+## Project Structure
+
+```text
+.
+├── app.py
+├── requirements.txt
+├── README.md
+├── data/                 # Downloaded TFDS datasets
+├── models/               # MNIST and EMNIST checkpoints and training history
+├── results/              # Evaluation reports and confusion matrices
+├── screenshots/          # Captured application screenshots
+├── src/
+│   ├── config.py
+│   ├── preprocessing.py
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── data/
+│   │   └── datasets.py
+│   └── models/
+│       ├── cnn.py
+│       └── inference.py
+└── tests/
+    ├── test_app.py
+    ├── test_datasets.py
+    ├── test_preprocessing.py
+    ├── test_cnn.py
+    ├── test_train.py
+    ├── test_evaluate.py
+    └── test_inference.py
+```
 
 ## Application Screenshot
 
